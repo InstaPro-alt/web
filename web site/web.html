@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="page-title">ZakiX // Modern Digital Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="progressBar"></div>
+
+    <audio id="bgMusic" autoplay="autoplay" loop="loop" preload="auto" muted="muted"></audio>
+    
+    <header>
+        <div class="logo">ZakiX.</div>
+        <nav>
+            <a href="#hero" data-key="nav-home">Home</a>
+            <a href="#tech" data-key="nav-tech">Expertise</a>
+            
+            <a href="#pricing" class="nav-cta-button" data-key="nav-cta">GET STARTED</a>
+        </nav>
+        <div class="language-selector">
+            <button onclick="changeLanguage('en')">EN</button>
+            <button onclick="changeLanguage('ru')">RU</button>
+        </div>
+    </header>
+
+    <main>
+        
+        <section class="hero" id="hero">
+            <div class="hero-content" data-scroll="fade-up">
+                <p class="greeting-text" data-key="hero-greeting">Digital Engineering & Strategy</p>
+                <h1 data-key="hero-title">BUILDING THE NEXT GENERATION OF WEB.</h1>
+                <p data-key="hero-subtitle">Bespoke digital architecture where function dictates form. Optimized for the elite.</p>
+                
+            </div>
+        </section>
+
+        <section id="tech" class="tech-section">
+            <h2 data-key="tech-header">CORE ARCHITECTURAL SERVICES</h2>
+            
+            <div class="tech-grid">
+                <div class="tech-wrapper" data-scroll="fade-up">
+                    <div class="tech-item">
+                        <span class="tech-icon">HTML/CSS</span>
+                        <h3 class="tech-title">STRUCTURAL INTEGRITY</h3>
+                        <p>Meticulous organization for flawless performance and future scalability.</p>
+                    </div>
+                </div>
+                <div class="tech-wrapper" data-scroll="fade-up" style="--delay: 0.1s;">
+                    <div class="tech-item">
+                        <span class="tech-icon">JS/API</span>
+                        <h3 class="tech-title">DYNAMIC INTERFACE</h3>
+                        <p>Clean, modern JavaScript for complex, high-speed interactivity.</p>
+                    </div>
+                </div>
+                <div class="tech-wrapper" data-scroll="fade-up" style="--delay: 0.2s;">
+                    <div class="tech-item">
+                        <span class="tech-icon">NODE/CLOUD</span>
+                        <h3 class="tech-title">ENTERPRISE SCALING</h3>
+                        <p>Robust backend solutions ensuring reliability and global readiness.</p>
+                    </div>
+                </div>
+                <div class="tech-wrapper" data-scroll="fade-up" style="--delay: 0.3s;">
+                    <div class="tech-item">
+                        <span class="tech-icon">UX/UI</span>
+                        <h3 class="tech-title">VISUAL IMPACT</h3>
+                        <p>Design focused on directness, clarity, and uncompromising aesthetic.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="focus" class="focus-section">
+            <h2 data-key="focus-header">OUR ENGAGEMENT PROMISE</h2>
+            
+            <div class="focus-grid">
+                <div class="focus-item" data-scroll="fade-up">
+                    <span class="focus-icon">1.</span>
+                    <h3 data-key="focus-1-title">DIRECT ACCESS</h3>
+                    <p data-key="focus-1-text">Rapid, dedicated communication via Telegram for streamlined project execution.</p>
+                </div>
+                
+                <div class="focus-item" data-scroll="fade-up">
+                    <span class="focus-icon">2.</span>
+                    <h3 data-key="focus-2-title">ABSOLUTE DISCRETION</h3>
+                    <p data-key="focus-2-text">Your privacy is non-negotiable. Full confidentiality is guaranteed (NDA ready).</p>
+                </div>
+                
+                <div class="focus-item" data-scroll="fade-up">
+                    <span class="focus-icon">3.</span>
+                    <h3 data-key="focus-3-title">TRANSPARENT FEE</h3>
+                    <p data-key="focus-3-text">A clear, non-complex initial fee secures your place on the project schedule.</p>
+                </div>
+            </div>
+            
+        </section>
+
+        <section id="pricing" class="pricing-section">
+            <h2 data-key="calc-header">START YOUR PROJECT NOW.</h2>
+            
+            <div class="price-box" data-scroll="fade-up">
+                <h3 data-key="service-name">THE INITIAL FEE PACKAGE</h3>
+                
+                <div class="price-line-large">
+                    <h4 data-key="total-due-label">STARTING AT:</h4>
+                    <span id="total-due-display" class="total-amount-display">$55</span> 
+                </div>
+
+                <p class="negotiable-note" data-key="negotiable-note">This fee covers initial consultation and architecture blueprinting. Full quotes are provided after detailed scoping.</p>
+
+                <a href="https://t.me/Zaki2007tm" target="_blank" class="checkout-button telegram-button" data-key="checkout-btn">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram Icon" class="telegram-icon">
+                    CONTACT ZakiX
+                </a>
+            </div>
+        </section>
+    
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="contact-info">
+                <h4>CONTACT</h4>
+                <p>Telegram: @Zaki2007tm</p>
+                <p>Instagram: zaki__ex.e_</p>
+            </div>
+            <p data-key="footer-text">© 2025 ZakiX. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
